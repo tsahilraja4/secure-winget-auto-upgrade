@@ -98,10 +98,4 @@ Preserve existing logs with `-KeepLogs`.
 
 This project is intended for personal workstations and small, directly managed environments. Enterprises should prefer centrally governed patch management, staged deployment rings, monitoring, and rollback controls.
 
-## LinkedIn
-
-A ready-to-edit project announcement is available in [LINKEDIN-POST.md](LINKEDIN-POST.md).
-
-## License
-
 [MIT](LICENSE)
